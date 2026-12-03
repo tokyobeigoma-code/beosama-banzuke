@@ -22,3 +22,6 @@ footer.section{background:#21304f;color:#fff;max-width:none;width:100%;padding:3
 
 /* Simplified calendar CTA and portrait navigation */
 .calendar strong{font-size:clamp(18px,3.2vw,24px);line-height:1.45}.calendar{min-height:84px}.portrait-controls{justify-content:flex-end;gap:10px}.portrait-controls button{min-width:40px;min-height:40px}@media(max-width:380px){.calendar strong{font-size:18px}}
+
+/* Anchor headings align directly below the sticky header. */
+html{scroll-padding-top:0}main section[id]{scroll-margin-top:0}main section[id] h2{scroll-margin-top:var(--header-height,64px)}
