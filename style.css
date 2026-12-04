@@ -43,3 +43,6 @@ html{scroll-padding-top:0}main section[id],#people{scroll-margin-top:12px}main .
 
 /* Compact calendar CTA on narrow screens */
 #events .calendar strong{font-size:clamp(12px,3.7vw,20px);line-height:1.5;white-space:nowrap}#events .calendar{gap:8px;padding:14px 10px;min-height:64px}#events .calendar-icon{width:26px;height:26px}#events .calendar-chevron{width:18px;height:18px}@media(max-width:350px){#events .calendar strong{white-space:normal;overflow-wrap:anywhere}}@media(min-width:600px){#events .calendar{padding:16px;gap:12px;min-height:84px}#events .calendar-icon{width:36px;height:36px}#events .calendar-chevron{width:24px;height:24px}}
+
+/* Keep the longer calendar label compact on mobile. */
+@media(min-width:351px) and (max-width:599px){#events .calendar strong{font-size:clamp(12px,3.45vw,18px)}}
