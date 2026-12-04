@@ -25,3 +25,6 @@ footer.section{background:#21304f;color:#fff;max-width:none;width:100%;padding:3
 
 /* Anchor headings align directly below the sticky header. */
 html{scroll-padding-top:0}main section[id]{scroll-margin-top:0}main section[id] h2{scroll-margin-top:var(--header-height,64px)}
+
+/* Show complete portrait cards at all times; no clipped scrolling track. */
+#people .people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;overflow:visible;touch-action:pan-y;cursor:default;min-width:0}#people .portrait{min-width:0;width:100%}#people .portrait:nth-child(n+4){display:none}#people .portrait img{width:100%;height:auto;object-fit:contain}#people .portrait figcaption{overflow-wrap:anywhere;white-space:normal}#people .people:focus-visible{outline:2px solid #ba822e;outline-offset:3px}
